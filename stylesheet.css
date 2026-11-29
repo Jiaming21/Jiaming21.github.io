@@ -163,6 +163,11 @@ span.highlight {
   width: 158px;
 }
 
+.poster-thumbnail.landscape {
+  aspect-ratio: auto;
+  height: auto;
+}
+
 .certificate-thumbnail {
   height: 120px;
   width: 160px;
